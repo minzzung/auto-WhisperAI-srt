@@ -1,0 +1,14 @@
+# Python 캐시 파일
+__pycache__/
+*.py[cod]
+
+# 가상환경
+venv/
+
+# mp4 영상 파일 (input 폴더 포함)
+*.mp4
+input/
+
+# IDE 관련 설정파일 (옵션)
+.vscode/
+*.log
